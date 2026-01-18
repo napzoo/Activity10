@@ -279,18 +279,6 @@ npm install
 3. Test thoroughly
 4. Submit a pull request
 
-## 📄 License
-
-[Specify your license here]
-
-## 👥 Authors
-
-[Add author information]
-
-## 📞 Support
-
-For issues or questions, please [open an issue](link-to-issues) or contact [support email].
-
 ---
 
 **Note**: This application requires both backend and frontend to be running simultaneously for full functionality.
